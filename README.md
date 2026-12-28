@@ -10,5 +10,6 @@
 
 **Active projects:** 
 - 🛡️ [agent-harness-sdk](https://github.com/mezawebdev/agent-harness-sdk) — a Claude Code framework for building agent harnesses, with tools, checks, and guards for defining what agents can do, what they should avoid, and what they need to verify.
+- 🦉 [ReviewVim](https://github.com/mezawebdev/ReviewVim) — a standalone Neovim distribution for reviewing Git diffs, following edits as agents save files, and previewing where changed code is used.
 
 **Connect with me:** [LinkedIn](https://linkedin.com/in/mezawebdev) | mezawebdev@gmail.com
